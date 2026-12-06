@@ -13,33 +13,33 @@
   },
   "config": {
     "commitizen": {
-      "path": "cz-conventional-changelog"
+      "path": "./node_modules/cz-conventional-changelog"
     }
   },
   "dependencies": {
-    "@vercel/speed-insights": "^2.0.0",
-    "next": "16.2.12",
-    "react": "^19.2.8",
-    "react-dom": "^19.2.8"
+    "@vercel/speed-insights": "^2.1.1",
+    "next": "16.5.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
   },
   "devDependencies": {
-    "@commitlint/cli": "^21.2.1",
-    "@commitlint/config-conventional": "^21.2.0",
+    "@commitlint/cli": "^21.3.0",
+    "@commitlint/config-conventional": "^21.3.0",
     "@semantic-release/changelog": "^7.0.0",
     "@semantic-release/git": "^11.0.1",
-    "@types/node": "^26.1.2",
-    "@types/react": "^19.2.17",
-    "@types/react-dom": "^19.2.3",
+    "@types/node": "^26.6.11",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
     "@types/remove-markdown": "^0.3.4",
-    "commitizen": "^4.3.2",
-    "conventional-changelog-conventionalcommits": "^10.2.1",
-    "cz-conventional-changelog": "^3.3.0",
-    "eslint": "^9.39.5",
-    "eslint-config-next": "^16.2.12",
+    "commitizen": "^5.0.2",
+    "conventional-changelog-conventionalcommits": "^10.4.1",
+    "cz-conventional-changelog": "^5.0.1",
+    "eslint": "^10.16.0",
+    "eslint-config-next": "^16.5.0",
     "husky": "^9.1.7",
-    "prettier": "^3.9.6",
-    "semantic-release": "^25.0.8",
+    "prettier": "^3.10.2",
+    "semantic-release": "^26.0.1",
     "typescript": "^6.0.3"
   },
-  "packageManager": "pnpm@10.33.4"
+  "packageManager": "pnpm@12.26.0"
 }
