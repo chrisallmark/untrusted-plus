@@ -1,3 +1,10 @@
+## [1.0.6](https://github.com/chrisallmark/untrusted-plus/compare/v1.0.5...v1.0.6) (2026-12-08)
+
+### Bug Fixes
+
+* update dockerfile ([811d939](https://github.com/chrisallmark/untrusted-plus/commit/811d939979c854eb67e44a640d0f5b2d274ac5f0))
+* update dockerfile ([b9fa5a8](https://github.com/chrisallmark/untrusted-plus/commit/b9fa5a87660fc4ac58049558ae89e4e12dd44240))
+
 ## [1.0.5](https://github.com/chrisallmark/untrusted-plus/compare/v1.0.4...v1.0.5) (2026-07-29)
 
 ## [1.0.4](https://github.com/chrisallmark/untrusted-plus/compare/v1.0.3...v1.0.4) (2026-06-05)
