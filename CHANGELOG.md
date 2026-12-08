@@ -1,3 +1,9 @@
+## [1.0.7](https://github.com/chrisallmark/untrusted-plus/compare/v1.0.6...v1.0.7) (2026-12-08)
+
+### Bug Fixes
+
+* address vulnerabilities ([39d9cf2](https://github.com/chrisallmark/untrusted-plus/commit/39d9cf2179a09fd38fa230347d3ebd285776423c))
+
 ## [1.0.6](https://github.com/chrisallmark/untrusted-plus/compare/v1.0.5...v1.0.6) (2026-12-08)
 
 ### Bug Fixes
