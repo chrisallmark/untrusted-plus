@@ -3,6 +3,8 @@ allowBuilds:
   unrs-resolver: true
 packages:
   - .
+overrides:
+  "@actions/http-client>undici": 6.29.2
 peerDependencyRules:
   allowedVersions:
     "@emnapi/core": "1.10"
