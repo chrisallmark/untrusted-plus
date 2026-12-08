@@ -1,5 +1,4 @@
 FROM node:26-alpine AS build-base
-RUN apk add --no-cache libc6-compat
 RUN npm install --global pnpm@12.26.0
 WORKDIR /app
 
