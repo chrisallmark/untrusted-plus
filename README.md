@@ -10,30 +10,34 @@ Players guide Dr. Eval through levels by finding and modifying editable sections
 
 The repo has two layers:
 
-- **Next.js wrapper** (`/src/`) — serves the game; the root route redirects to the static game entry point
+- **Next.js wrapper** (`/src/`) — serves the game; the root route opens the static game on viewports at least 1344 × 768 and shows a desktop requirement message on smaller viewports
 - **Legacy game engine** (`/untrusted/`) — vanilla JavaScript built via Makefile, with rot.js for rendering and CodeMirror for the in-game editor
 
 ## Prerequisites
 
-- **Node.js** 22+ and **pnpm** 11 (`corepack enable` or `npm i -g pnpm`)
-- **Java** (for `make release` — used by YUI Compressor during `pnpm build`)
+- **Node.js** 26.13 or later within the 26.x line, matching the release workflow
+- **pnpm** 12.26.0, as pinned in `package.json`
+- **Bash**, **Make**, and **Java** to build and copy the game assets
 
 ## Development
 
 ```bash
-pnpm dev        # Start Next.js dev server (turbopack)
-pnpm build      # Build game engine, then Next.js app
-pnpm start      # Start production server
-pnpm lint       # Run ESLint
+pnpm install
+npm_config_script_shell=/bin/bash pnpm untrusted
+pnpm dev
 ```
 
-To work on the game engine directly:
+Open [http://localhost:3000](http://localhost:3000). Rerun the `untrusted` script when game assets or engine files change. It builds the game with Java and copies it into `public/untrusted/`. Bash handles the copy command’s brace expansion.
+
+For a production build, run `npm_config_script_shell=/bin/bash pnpm build` followed by `pnpm start`. Run `pnpm lint` for ESLint.
+
+To build and preview the game engine directly with Python 3:
 
 ```bash
 cd untrusted
 make            # Unminified debug build
 make release    # Minified production build (requires Java)
-make runlocal   # Serve locally for testing
+python3 -m http.server 8080  # Serve the game at http://localhost:8080
 ```
 
 ## Docker
